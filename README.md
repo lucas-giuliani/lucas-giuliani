@@ -7,9 +7,11 @@
 
 ## Sobre mí
 
-Diseño experiencias que conectan personas con tecnología. Más de 10 años trabajando en productos digitales complejos, desde startups hasta corporaciones como Movistar/Telefónica Hispam. Con foco en UX Research, arquitectura de información y diseño end-to-end.
+Soy Product Designer, UX Lead y Service Designer. Trabajo en la intersección entre diseño, negocio y tecnología, tratando de entender el problema antes de empezar a diseñar la solución.
 
-Trabajo en la intersección de diseño, negocio y tecnología. No solo dibujo pantallas: entiendo el problema antes de diseñar la solución.
+Tengo más de 20 años de experiencia en diseño y comunicación, y más de 10 años enfocado en UX, CX y productos digitales. Trabajé en proyectos regionales, startups y ecosistemas complejos para organizaciones como Movistar y Telefónica Hispam.
+
+No uso GitHub solamente como repositorio de código. También quiero convertir este espacio en un registro de proyectos, procesos, decisiones de diseño, experimentos y herramientas que normalmente quedan escondidos detrás de la interfaz final.
 
 ---
 
