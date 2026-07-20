@@ -7,7 +7,7 @@
 
 ## Sobre mí
 
-Diseño experiencias que conectan personas con tecnología. Más de 20 años trabajando en productos digitales complejos — desde startups hasta corporaciones como Movistar/Telefónica Hispam — con foco en UX Research, arquitectura de información y diseño end-to-end.
+Diseño experiencias que conectan personas con tecnología. Más de 10 años trabajando en productos digitales complejos — desde startups hasta corporaciones como Movistar/Telefónica Hispam — con foco en UX Research, arquitectura de información y diseño end-to-end.
 
 Trabajo en la intersección de diseño, negocio y tecnología. No solo dibujo pantallas: entiendo el problema antes de diseñar la solución.
 
