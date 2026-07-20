@@ -7,7 +7,7 @@
 
 ## Sobre mí
 
-Diseño experiencias que conectan personas con tecnología. Más de 10 años trabajando en productos digitales complejos — desde startups hasta corporaciones como Movistar/Telefónica Hispam — con foco en UX Research, arquitectura de información y diseño end-to-end.
+Diseño experiencias que conectan personas con tecnología. Más de 10 años trabajando en productos digitales complejos, desde startups hasta corporaciones como Movistar/Telefónica Hispam. Con foco en UX Research, arquitectura de información y diseño end-to-end.
 
 Trabajo en la intersección de diseño, negocio y tecnología. No solo dibujo pantallas: entiendo el problema antes de diseñar la solución.
 
@@ -52,7 +52,7 @@ Trabajo en la intersección de diseño, negocio y tecnología. No solo dibujo pa
 ![Microsoft Teams](https://img.shields.io/badge/Microsoft%20Teams-6264A7?style=flat&logo=microsoft-teams&logoColor=white)
 ![Microsoft Copilot](https://img.shields.io/badge/Microsoft%20Copilot-0078D4?style=flat&logo=microsoft&logoColor=white)
 
-**Código & web**  
+**Laboratorio web**  
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![Visual Studio Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
