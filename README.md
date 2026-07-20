@@ -68,10 +68,10 @@ Trabajo en la intersección de diseño, negocio y tecnología. No solo dibujo pa
 
 ## Experiencia destacada
 
-- 🔵 **Movistar Argentina / Telefónica Hispam** — UX Lead, CX Manager, Product Designer Sr. (2020–2025)
 - 🟡 **Skynet Games** — Product Designer Sr. Freelance (2025–presente)
-- 🔴 **correCanguro** — Fundador, Product Designer / Consultor UX (2005–2019)
+- 🔵 **Movistar Argentina / Telefónica Hispam** — UX Lead, CX Manager, Product Designer Sr. (2020–2025)
 - ⚫ **Radio Mitre** — Product Designer Sr. (2019–2020)
+- 🔴 **correCanguro** — Fundador, Product Designer / Consultor UX (2005–2019)
 
 ---
 
