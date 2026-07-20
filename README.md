@@ -77,6 +77,15 @@ No uso GitHub solamente como repositorio de código. También quiero convertir e
 
 ---
 
-## Métricas reales
+## Impacto y resultados
 
-| Proyecto |
+Algunos resultados concretos de proyectos en los que participé:
+
+| Contexto                                        | Resultado                                 |
+| ----------------------------------------------- | ----------------------------------------- |
+| Construcción y evolución de equipos de diseño   | Crecimiento del equipo de 4 a 30 personas |
+| Optimización del proceso de entrega             | Reducción del SLA de diseño de 7 a 2 días |
+| Rediseño y evolución del e-commerce de Movistar | Incremento del 45 % en ventas             |
+
+Estos números no explican por sí solos todo el trabajo, pero ayudan a mostrar que el diseño también puede impactar en la operación, la velocidad de los equipos y los resultados del negocio.
+
