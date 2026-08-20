@@ -1,4 +1,4 @@
-# Hola, soy Lucas Giuliani 👋
+# Hola, soy 👾 Lucas Giuliani 👋
 
 **Product Designer · UX Lead · Service Designer**  
 📍 Buenos Aires, Argentina
